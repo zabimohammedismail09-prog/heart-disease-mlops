@@ -3,7 +3,7 @@
 
 API that predicts heart disease risk from 11 patient features.
 
-**Live demo:** https://YOUR-RENDER-URL/docs
+**Live demo:** https://heart-disease-mlops-pcuh.onrender.com/docs
 
 ## Pipeline
 Data -> scikit-learn Pipeline -> MLflow tracking -> FastAPI -> pytest -> GitHub Actions -> Docker -> Render
